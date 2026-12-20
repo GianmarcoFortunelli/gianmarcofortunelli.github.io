@@ -4,11 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="KONqvhmZNx6AgqfirWbbGt-42EU5bqwzqbMi4gh2FRo">
-  <meta name="description" content="Gianmarco Fortunelli — Electronic engineering MSc. Computer architecture, RTL design, ASIC, hardware security.">
+  <meta name="description" content="Gianmarco Fortunelli — Electronic engineer. Computer architecture, RTL design, ASIC, hardware security.">
   <title>Gianmarco Fortunelli</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230d1117'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='serif' font-size='34' fill='%23e8b86d'%3EG%3C/text%3E%3C/svg%3E" type="image/svg+xml">
   <style>
     :root {
@@ -20,8 +17,8 @@
       --faint:    #4a5260;
       --amber:    #e8b86d;
       --amber-bg: rgba(232, 184, 109, 0.08);
-      --display:  "Syne", sans-serif;
-      --body:     "Jost", sans-serif;
+      --display:  system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --body:     system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       --max:      820px;
     }
 
@@ -265,7 +262,7 @@
 
     .proj-item {
       display: grid;
-      grid-template-columns: 1fr auto;
+      grid-template-columns: minmax(0, 1fr) auto auto;
       gap: 20px;
       align-items: start;
       padding: 26px 0;
@@ -469,6 +466,204 @@
       .proj-item { grid-template-columns: 1fr; }
       .proj-chip { display: none; }
     }
+    /* Personal academic portfolio with a restrained editorial hierarchy. */
+    :root {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --border: #e1e5e9;
+      --ink: #202a35;
+      --muted: #4e5b69;
+      --faint: #687583;
+      --amber: #245a8d;
+      --amber-bg: #f2f6fa;
+      --max: 900px;
+      --display: Georgia, "Times New Roman", serif;
+      --body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    body {
+      color: var(--ink);
+      background: #fff;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    nav { position: static; background: #fff; }
+    .nav-inner { padding: 20px 0; }
+    .nav-name { color: #202a35; font-size: .94rem; }
+    .nav-links { gap: 24px; }
+    .nav-links a { color: #586675; font-size: .9rem; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: #245a8d; }
+
+    .hero { padding: 62px 0 42px; border: 0; }
+    .hero-kicker {
+      display: block;
+      padding: 0;
+      margin: 0 0 13px;
+      color: #526171;
+      background: none;
+      border: 0;
+      border-radius: 0;
+      font-size: .95rem;
+      font-weight: 500;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .hero-name {
+      color: #17212b;
+      font-family: var(--display);
+      font-size: clamp(3.2rem, 7vw, 5rem);
+      font-weight: 500;
+      letter-spacing: -.045em;
+      line-height: 1.02;
+      text-shadow: none;
+      margin: 0 0 20px;
+    }
+    .hero-bio {
+      max-width: 66ch;
+      color: #465463;
+      font-size: 1.08rem;
+      font-weight: 400;
+      line-height: 1.7;
+      margin: 0;
+    }
+    .hero-links { margin: 24px 0 0; gap: 16px; }
+    .btn {
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      color: #245a8d;
+      background: transparent;
+      font-size: .94rem;
+      font-weight: 500;
+    }
+    .btn:hover, .btn:focus-visible {
+      color: #173d60;
+      background: transparent;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .btn-primary {
+      border: 0;
+      color: #245a8d;
+      background: transparent;
+    }
+    .btn-primary:hover, .btn-primary:focus-visible {
+      border: 0;
+      color: #173d60;
+      background: transparent;
+    }
+
+    section { padding: 34px 0; border: 0; }
+    .sec-head { margin: 0 0 18px; }
+    .sec-title {
+      color: #202a35;
+      font-family: var(--display);
+      font-size: 1.35rem;
+      font-weight: 500;
+      letter-spacing: -.015em;
+      text-transform: none;
+    }
+    .sec-rule { background: #d9dfe5; }
+    .tl-item {
+      padding: 16px 0;
+      border-bottom: 1px solid #e7eaee;
+    }
+    .tl-item:last-child { border-bottom: 0; }
+    .tl-date .from { color: #245a8d; font-size: .9rem; }
+    .tl-date .to { color: #687583; font-size: .84rem; }
+    .tl-org {
+      margin-bottom: 2px;
+      color: #596777;
+      font-size: .88rem;
+      letter-spacing: 0;
+      text-transform: none;
+      opacity: 1;
+    }
+    .tl-role { margin-bottom: 4px; color: #202a35; font-size: 1.05rem; }
+    .tl-desc { max-width: 68ch; color: #4e5b69; font-size: .95rem; }
+
+    .proj-list { display: block; }
+    .proj-item {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: start;
+      padding: 17px 0;
+      margin: 0;
+      border: 0;
+      border-bottom: 1px solid #e1e5e9;
+      border-radius: 0;
+      background: transparent;
+      box-shadow: none;
+      transform: none;
+      transition: color .16s;
+    }
+    .proj-item:last-child { border-bottom: 0; }
+    .proj-item:hover {
+      border-color: #e1e5e9;
+      background: transparent;
+      box-shadow: none;
+      transform: none;
+    }
+    .proj-item:hover .proj-name { color: #245a8d; }
+    .proj-name { margin-bottom: 4px; color: #202a35; font-size: 1.03rem; }
+    .proj-desc { max-width: 68ch; color: #4e5b69; font-size: .93rem; }
+    .proj-chip {
+      margin: 2px 0 0;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+      color: #687583;
+      font-size: .82rem;
+      font-weight: 400;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .proj-arrow { color: #245a8d; }
+
+    .two-col { gap: 36px; }
+    .pub-list { gap: 0; }
+    .pub-item {
+      padding: 17px 0;
+      border: 0;
+      border-bottom: 1px solid #e1e5e9;
+      border-radius: 0;
+      background: transparent;
+    }
+    .pub-item:last-child { border-bottom: 0; }
+    .pub-item:hover { border-color: #e1e5e9; }
+    .pub-venue, .col-label {
+      color: #245a8d;
+      font-size: .83rem;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+    .pub-title { color: #202a35; font-size: 1rem; }
+    .pub-authors { color: #596777; font-size: .9rem; }
+    .pub-doi { color: #245a8d; }
+    .plain-list li, .skill-group li { color: #4e5b69; }
+    .contact-head { color: #202a35; font-family: var(--display); font-weight: 500; }
+    .contact-sub { color: #4e5b69; }
+    footer { color: #687583; }
+    a:focus-visible { outline: 2px solid #245a8d; outline-offset: 3px; }
+
+    @media (max-width: 640px) {
+      .wrap { width: min(calc(100% - 36px), var(--max)); }
+      .nav-inner { padding: 16px 0; }
+      .nav-links { gap: 15px; }
+      .nav-links a { font-size: .82rem; }
+      .hero { padding: 42px 0 26px; }
+      .hero-name { font-size: clamp(3rem, 13vw, 4.2rem); }
+      .hero-bio { font-size: 1rem; }
+      section { padding: 26px 0; }
+      .proj-item { grid-template-columns: 1fr; gap: 4px; }
+      .proj-chip { display: block; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
   </style>
 </head>
 <body>
@@ -479,7 +674,7 @@
       <ul class="nav-links">
         <li><a href="#education">Education</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
+        <li><a href="#projects">Research</a></li>
         <li><a href="#publications">Publications</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -490,27 +685,16 @@
 
     <!-- HERO -->
     <div class="hero" id="top">
-      <p class="hero-kicker">Electronic Engineering MSc</p>
+      <p class="hero-kicker">PhD student at ETH Zürich</p>
       <h1 class="hero-name">Gianmarco<br>Fortunelli</h1>
       <p class="hero-bio">
-        MSc student in Electronic Engineering interested in computer architecture,
-        RTL design, ASIC, FPGA-based acceleration, and hardware security. I care about how
-        design choices at the electronic level shape performance, power, and security —
-        from arithmetic units and FPGA pipelines to cache-timing side channels.
+        I am a PhD student at the Integrated Systems Laboratory (IIS), ETH Zurich,
+        focusing on computer architecture and hardware design for artificial intelligence.
       </p>
       <div class="hero-links">
         <a class="btn btn-primary" href="mailto:gianmarcofortunelli@gmail.com">gianmarcofortunelli@gmail.com</a>
         <a class="btn" href="https://www.linkedin.com/in/gianmarco-fortunelli-983218268/" target="_blank" rel="noopener">LinkedIn ↗</a>
         <a class="btn" href="https://github.com/GianmarcoFortunelli" target="_blank" rel="noopener">GitHub ↗</a>
-      </div>
-      <div class="hero-tags">
-        <span class="tag">Computer Architecture</span>
-        <span class="tag">RTL Design</span>
-        <span class="tag">ASIC</span>
-        <span class="tag">FPGA</span>
-        <span class="tag">RISC-V</span>
-        <span class="tag">Hardware Security</span>
-        <span class="tag">Digital Design</span>
       </div>
     </div>
 
@@ -521,55 +705,38 @@
         <div class="sec-rule"></div>
       </div>
       <div class="tl">
-
         <div class="tl-item">
-          <div class="tl-date">
-            <span class="from">2026</span>
-            <span class="to">Present</span>
-          </div>
+          <div class="tl-date"><span class="from">Nov 2026</span><span class="to">Present</span></div>
           <div>
-            <p class="tl-org">ETH Zurich — Switzerland</p>
-            <p class="tl-role">Master's Thesis Student</p>
-            <p class="tl-desc">Designing a configurable multi-datatype arithmetic unit for ML workloads, extending the MXDOTP RISC-V ISA extension to support FP16 accumulation and mixed-datatype operations. Supervised by Danilo Cammarata, Gamze Islamoglu, and Prof. Dr. L. Benini.</p>
+            <p class="tl-org">ETH Zürich</p>
+            <p class="tl-role">PhD in Electrical Engineering</p>
+            <p class="tl-desc">Research on hardware architectures for artificial intelligence.</p>
           </div>
         </div>
-
         <div class="tl-item">
-          <div class="tl-date">
-            <span class="from">2025</span>
-            <span class="to">Present</span>
-          </div>
+          <div class="tl-date"><span class="from">Sep 2024</span><span class="to">Oct 2026</span></div>
           <div>
-            <p class="tl-org">EURECOM — Sophia Antipolis, France</p>
-            <p class="tl-role">MSc Internet of Things — Double Degree</p>
-            <p class="tl-desc">Double-degree with Politecnico di Torino. Courses: System Security, Machine Learning and Intelligent Systems, Reinforcement Learning, Software Development. Semester project on cache-timing attacks against T-table AES on RISC-V hardware.</p>
+            <p class="tl-org">Politecnico di Torino</p>
+            <p class="tl-role">MSc in Electronics Engineering</p>
+            <p class="tl-desc">Embedded Systems. Graduated with 110/110 cum laude. Double degree with EURECOM and thesis at ETH Zürich.</p>
           </div>
         </div>
-
         <div class="tl-item">
-          <div class="tl-date">
-            <span class="from">2024</span>
-            <span class="to">Present</span>
-          </div>
+          <div class="tl-date"><span class="from">Sep 2025</span><span class="to">Jul 2026</span></div>
           <div>
-            <p class="tl-org">Politecnico di Torino — Italy</p>
-            <p class="tl-role">MSc Electronic Engineering — Embedded Systems</p>
-            <p class="tl-desc">GPA 29.1/30. Courses: Computer Architectures, Microelectronic Systems, Integrated Systems Architecture, Synthesis and Optimization of Digital Systems, Operating Systems.</p>
+            <p class="tl-org">EURECOM</p>
+            <p class="tl-role">MSc in Internet of Things</p>
+            <p class="tl-desc">Double degree with Politecnico di Torino.</p>
           </div>
         </div>
-
         <div class="tl-item">
-          <div class="tl-date">
-            <span class="from">2021</span>
-            <span class="to">2024</span>
-          </div>
+          <div class="tl-date"><span class="from">2021</span><span class="to">2024</span></div>
           <div>
-            <p class="tl-org">Politecnico di Torino / Tongji University</p>
-            <p class="tl-role">BSc Electronic Engineering — Double Degree</p>
-            <p class="tl-desc">Final grade: 109/110. Double-degree with Tongji University, Shanghai. Final project: FPGA-based digital control of an agro-tech sensor using complex ASM.</p>
+            <p class="tl-org">Politecnico di Torino and Tongji University</p>
+            <p class="tl-role">BSc in Electronics Engineering</p>
+            <p class="tl-desc">Double degree. Graduated with 109/110.</p>
           </div>
         </div>
-
       </div>
     </section>
 
@@ -580,67 +747,45 @@
         <div class="sec-rule"></div>
       </div>
       <div class="tl">
-
         <div class="tl-item">
-          <div class="tl-date">
-            <span class="from">2025</span>
-            <span class="to">Present</span>
-          </div>
+          <div class="tl-date"><span class="from">Nov 2026</span><span class="to">Present</span></div>
           <div>
-            <p class="tl-org">EURECOM — France</p>
+            <p class="tl-org">ETH Zürich and PULP Platform</p>
+            <p class="tl-role">Doctoral Student</p>
+            <p class="tl-desc">Design and development of hardware architectures for AI applications.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date"><span class="from">Feb 2026</span><span class="to">Dec 2026</span></div>
+          <div>
+            <p class="tl-org">ETH Zürich</p>
+            <p class="tl-role">Master Thesis Student</p>
+            <p class="tl-desc">Low-precision floating-point architectures for machine learning workloads.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-date"><span class="from">Sep 2025</span><span class="to">Feb 2026</span></div>
+          <div>
+            <p class="tl-org">EURECOM</p>
             <p class="tl-role">Graduate Researcher</p>
-            <p class="tl-desc">Research under Prof. R. Pacalet on hardware security and microarchitectural side-channel attacks on RISC-V. Developed and evaluated a cross-process L1 Prime+Probe attack against T-table AES on a BeagleV Fire / PolarFire SoC — cache-timing leakage, attacker-victim synchronization, noise characterization, and statistical key inference. Work accepted as a poster at RISC-V Summit Europe 2026.</p>
+            <p class="tl-desc">Microarchitectural security and side-channel analysis on RISC-V architectures.</p>
           </div>
         </div>
-
         <div class="tl-item">
-          <div class="tl-date">
-            <span class="from">2023</span>
-            <span class="to">2025</span>
-          </div>
+          <div class="tl-date"><span class="from">Sep 2023</span><span class="to">Sep 2025</span></div>
           <div>
-            <p class="tl-org">Team RoboTO — Italy</p>
+            <p class="tl-org">RoboTO</p>
             <p class="tl-role">Electronics Division Leader</p>
-            <p class="tl-desc">Led the electronics division, coordinated a student team, managed deadlines, and developed supercapacitor modules for RMNA 2025 in San Diego (DJI Robomaster). Mentored junior members.</p>
           </div>
         </div>
-
         <div class="tl-item">
-          <div class="tl-date">
-            <span class="from">2024</span>
-            <span class="to">2025</span>
-          </div>
+          <div class="tl-date"><span class="from">Mar 2023</span><span class="to">Dec 2023</span></div>
           <div>
-            <p class="tl-org">University of Perugia — Italy</p>
-            <p class="tl-role">Research Collaborator</p>
-            <p class="tl-desc">Under Prof. S. Simonetti on biomechanical support systems. Designed and validated a back brace monitoring system using FSR sensors.</p>
-          </div>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-date">
-            <span class="from">2023</span>
-            <span class="to">2024</span>
-          </div>
-          <div>
-            <p class="tl-org">Politecnico di Torino — Italy</p>
-            <p class="tl-role">Teaching Assistant</p>
-            <p class="tl-desc">TA for Computer Science (Python) course, A.Y. 2023/2024. Supported students during programming labs and algorithmic design activities.</p>
-          </div>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-date">
-            <span class="from">2022</span>
-            <span class="to">2023</span>
-          </div>
-          <div>
-            <p class="tl-org">Tongji University — China</p>
+            <p class="tl-org">Tongji University</p>
             <p class="tl-role">Undergraduate Researcher</p>
-            <p class="tl-desc">Supervised by Prof. X. Gong. Research on biological signal processing and EEG-based brain-computer interfaces for emotion recognition. Published at IEEE ICNC-FSKD 2024.</p>
+            <p class="tl-desc">Research on biological signal processing and EEG based emotion recognition.</p>
           </div>
         </div>
-
       </div>
     </section>
 
@@ -652,85 +797,51 @@
       </div>
       <div class="proj-list">
 
+        <a class="proj-item" href="https://github.com/pulp-platform/cvfpu/pull/35" target="_blank" rel="noopener">
+          <div>
+            <p class="proj-name">Microscaling Arithmetic in CVFPU</p>
+            <p class="proj-desc">Extended CVFPU with mixed-format MX dot products, FP16 accumulation, and MX conversions. Merged upstream.</p>
+          </div>
+          <span class="proj-chip">RISC-V and ML Hardware</span>
+          <span class="proj-arrow">↗</span>
+        </a>
         <a class="proj-item" href="https://github.com/GianmarcoFortunelli/Conv1D-Accelerator-Croc-SoC" target="_blank" rel="noopener">
           <div>
             <p class="proj-name">Multichannel Conv1D Hardware Accelerator</p>
-            <p class="proj-desc">RTL accelerator for 1D convolution under strict resource constraints. Output-centric scheduling, tiling, Croc SoC integration, bare-metal C drivers, full RTL-to-GDSII flow. 149.5× CPU speedup. Verilator, Yosys, OpenROAD.</p>
+            <p class="proj-desc">RTL accelerator integrated into the Croc SoC, achieving 149.5× speedup over the CPU baseline.</p>
           </div>
-          <span class="proj-chip">Accelerator · RTL</span>
+          <span class="proj-chip">Accelerator and RTL</span>
           <span class="proj-arrow">↗</span>
         </a>
-
-        <a class="proj-item" href="https://github.com/GianmarcoFortunelli" target="_blank" rel="noopener">
-          <div>
-            <p class="proj-name">Low-Latency FPGA Pipeline for UDP Market-Data Processing</p>
-            <p class="proj-desc">Zynq-based FPGA pipeline for MoldUDP64 / ITCH UDP market-data processing. Flat-FSM RTL parser for Ethernet, IPv4, UDP, MoldUDP64, and ITCH Trade messages, connected to a fixed-point decision engine. Deterministic packet parsing and hardware-accelerated decision logic. Verilog, Vivado, Vitis, AXI-Stream, AXI DMA, AXI-Lite, Zynq-7020.</p>
-          </div>
-          <span class="proj-chip">FPGA · Low-Latency</span>
-          <span class="proj-arrow">↗</span>
-        </a>
-
         <a class="proj-item" href="https://github.com/GianmarcoFortunelli/Cache-Timing-AES-RISCV" target="_blank" rel="noopener">
           <div>
             <p class="proj-name">Cache-Timing AES on RISC-V</p>
-            <p class="proj-desc">Cross-process L1 Prime+Probe attack on T-table AES. BeagleV Fire / PolarFire SoC. Cache-set leakage analysis, attacker-victim sync, noise characterization, partial key recovery via statistical inference.</p>
+            <p class="proj-desc">Cross-process cache-timing research on RISC-V, presented at RISC-V Summit Europe 2026.</p>
           </div>
           <span class="proj-chip">HW Security</span>
           <span class="proj-arrow">↗</span>
         </a>
-
         <a class="proj-item" href="https://github.com/GianmarcoFortunelli/DLX-Processor" target="_blank" rel="noopener">
           <div>
             <p class="proj-name">Pipelined DLX Processor</p>
-            <p class="proj-desc">Fully pipelined DLX processor in RTL. Full instruction support, branch prediction, hazard management, and forwarding logic. Performance-oriented datapath/control design. VHDL, QuestaSim.</p>
+            <p class="proj-desc">Pipelined VHDL processor with branch prediction and hazard handling.</p>
           </div>
-          <span class="proj-chip">Processor · VHDL</span>
+          <span class="proj-chip">Processor and VHDL</span>
           <span class="proj-arrow">↗</span>
         </a>
-
-        <a class="proj-item" href="https://github.com/GianmarcoFortunelli/MultiVth_power_optimization" target="_blank" rel="noopener">
-          <div>
-            <p class="proj-name">Multi-Vth Power Optimization</p>
-            <p class="proj-desc">TCL-based low-power optimization flow: selective cell swapping to higher-Vth variants while preserving timing, with automated tuning and result aggregation in Synopsys PrimeTime.</p>
-          </div>
-          <span class="proj-chip">ASIC Flow · TCL</span>
-          <span class="proj-arrow">↗</span>
-        </a>
-
-        <a class="proj-item" href="https://github.com/GianmarcoFortunelli/Linux-Scheduler-Experiments" target="_blank" rel="noopener">
-          <div>
-            <p class="proj-name">Linux Scheduler Experiments</p>
-            <p class="proj-desc">Automated benchmarking of Linux scheduling policies in a QEMU environment: kernel config, workload execution, tracing, latency analysis. Linux 5.4.281, QEMU, BusyBox, Ftrace, GCC.</p>
-          </div>
-          <span class="proj-chip">OS · Systems</span>
-          <span class="proj-arrow">↗</span>
-        </a>
-
-        <a class="proj-item" href="https://github.com/GianmarcoFortunelli/PACMAN" target="_blank" rel="noopener">
-          <div>
-            <p class="proj-name">PACMAN Embedded Game</p>
-            <p class="proj-desc">Custom Pac-Man on LandTiger LPC1768. Real-time gameplay, joystick input, A* ghost pathfinding, chase/frightened FSM, scoring, sound effects. C, Keil µVision, ARM Cortex-M3.</p>
-          </div>
-          <span class="proj-chip">Embedded · C</span>
-          <span class="proj-arrow">↗</span>
-        </a>
-
       </div>
     </section>
 
     <!-- PUBLICATIONS & AWARDS -->
     <section id="publications">
       <div class="sec-head">
-        <span class="sec-title">Publications &amp; Awards</span>
+        <span class="sec-title">Publications</span>
         <div class="sec-rule"></div>
       </div>
 
-      <div class="two-col">
-        <div>
-          <p class="col-label">Publications</p>
-          <div class="pub-list">
+      <div class="pub-list">
             <div class="pub-item">
-              <p class="pub-venue">RISC-V Summit Europe 2026 — Accepted Poster</p>
+              <p class="pub-venue">RISC-V Summit Europe 2026 — Presented Poster</p>
               <p class="pub-title">From Leakage to Exploitability: Empirical Study of Cross-Process L1 Prime+Probe on RISC-V</p>
               <p class="pub-authors">G. Fortunelli, R. Pacalet.</p>
             </div>
@@ -740,84 +851,6 @@
               <p class="pub-authors">M. Zhao, G. Fortunelli, Z. He, X. Gong, A. Cohn.</p>
               <a class="pub-doi" href="https://doi.org/10.1109/ICNC-FSKD64080.2024.10702312" target="_blank" rel="noopener">doi: 10.1109/ICNC-FSKD64080.2024.10702312 ↗</a>
             </div>
-          </div>
-        </div>
-
-        <div>
-          <div style="margin-bottom: 36px;">
-            <p class="col-label">Awards</p>
-            <ul class="plain-list">
-              <li>Politong Scholarship — PoliTo–Tongji double-degree</li>
-              <li>Erasmus Scholarship — PoliTo–EURECOM double-degree</li>
-              <li>Progetto Intraprendenti Honors Program — top 200 students</li>
-              <li>Matematica e Realtà National Math Competition — winner, 2021</li>
-            </ul>
-          </div>
-          <div>
-            <p class="col-label">Languages</p>
-            <ul class="plain-list">
-              <li>Italian — Native</li>
-              <li>English — Advanced (C1)</li>
-              <li>French — Basic</li>
-              <li>Chinese — Basic</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SKILLS -->
-    <section>
-      <div class="sec-head">
-        <span class="sec-title">Technical Profile</span>
-        <div class="sec-rule"></div>
-      </div>
-      <div class="skills-wrap">
-        <div class="skill-group">
-          <h4>HDL / Languages</h4>
-          <ul>
-            <li>Verilog / SystemVerilog</li>
-            <li>VHDL</li>
-            <li>C</li>
-            <li>Python</li>
-            <li>TCL</li>
-            <li>Bash</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h4>EDA / Synthesis</h4>
-          <ul>
-            <li>Synopsys DC Shell</li>
-            <li>Synopsys PrimeTime</li>
-            <li>QuestaSim</li>
-            <li>Verilator</li>
-            <li>Yosys / OpenROAD</li>
-            <li>Vivado / Vitis</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h4>Systems / FPGA</h4>
-          <ul>
-            <li>Zynq-7020</li>
-            <li>AXI-Stream / AXI DMA</li>
-            <li>RISC-V ISA</li>
-            <li>QEMU</li>
-            <li>GCC toolchain</li>
-            <li>Linux kernel</li>
-            <li>ARM Cortex-M</li>
-          </ul>
-        </div>
-        <div class="skill-group">
-          <h4>Research Areas</h4>
-          <ul>
-            <li>Computer Architecture</li>
-            <li>RTL Design</li>
-            <li>ASIC Flow</li>
-            <li>Hardware Security</li>
-            <li>Side-Channel Analysis</li>
-            <li>ML Hardware</li>
-          </ul>
-        </div>
       </div>
     </section>
 
@@ -827,8 +860,7 @@
         <span class="sec-title">Contact</span>
         <div class="sec-rule"></div>
       </div>
-      <h2 class="contact-head">Let's connect.</h2>
-      <p class="contact-sub">Available for research collaboration and internship opportunities. The fastest route is email or LinkedIn.</p>
+      <p class="contact-sub">Email is the best way to reach me.</p>
       <div class="contact-links">
         <a class="btn btn-primary" href="mailto:gianmarcofortunelli@gmail.com">gianmarcofortunelli@gmail.com</a>
         <a class="btn" href="https://www.linkedin.com/in/gianmarco-fortunelli-983218268/" target="_blank" rel="noopener">LinkedIn ↗</a>
@@ -839,7 +871,7 @@
   </div>
 
   <footer>
-    <div class="wrap">Gianmarco Fortunelli · gianmarcofortunelli.github.io</div>
+    <div class="wrap">Gianmarco Fortunelli   gianmarcofortunelli.github.io</div>
   </footer>
 
 </body>
